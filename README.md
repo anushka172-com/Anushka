@@ -42,7 +42,7 @@ I am a passionate Computer Science student who loves learning programming and de
 
 ## 📫 Connect With Me
 
-- GitHub: https://github.com/Anushka
+- GitHub: https://github.com//smanojsingh172-com
 - Email: smanojsingh172@gmail.com
 
 ---
